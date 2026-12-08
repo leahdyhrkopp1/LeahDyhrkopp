@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cox Concierge: An AI Front Desk Copilot · Leah Dyhrkopp</title>
+  <meta name="description" content="A GenAI front desk copilot for private clubs that answers staff and member questions from the club’s own policies.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">LD</span>
+        <span class="brand-name">Leah Dyhrkopp</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#work" aria-current="page">Work</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="project-hero">
+      <div class="wrap">
+        <a class="back-link" href="index.html#work">← All work</a>
+        <p class="eyebrow">Case study · Generative AI for Business capstone</p>
+        <h1>Cox Concierge: <em class="serif-italic">An AI Front Desk Copilot</em></h1>
+        <p class="lede">Cox Concierge gives front desk staff and members of a private club instant, friendly answers drawn only from the club’s own policies. I built it for my Generative AI capstone after noticing a real gap in my own part-time job, where helping members with their questions is part of every shift.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://leahdyhrkopp1.github.io/cox-concierge/" target="_blank" rel="noopener">Open Cox Concierge <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://github.com/leahdyhrkopp1/cox-concierge" target="_blank" rel="noopener">View the code on GitHub</a>
+        </div>
+        <dl class="meta-row">
+          <div><dt>Course</dt><dd>Generative AI for Business (ITOM 6216)</dd></div>
+          <div><dt>Team</dt><dd>Built with a classmate</dd></div>
+          <div><dt>Tools</dt><dd>Google Gemini · RAG · GitHub Pages</dd></div>
+          <div><dt>When</dt><dd>December 2026</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="split reveal">
+          <div class="split-label">Why I built it</div>
+          <div class="prose">
+            <p>At Dallas Country Club, I work in a client-facing role where members come to me with questions throughout my shifts: What time does the pool open? Can I bring guests this weekend? What’s the dress code for dinner? Clubs run on hundreds of rules, and new staff can take weeks to learn them. In the meantime, members wait while we look things up, and the answer can depend on who they ask.</p>
+            <p>My capstone partner works a similar concierge-style job at a gym and had noticed the same thing. For our final project, we decided to build the tool we wished we had at work.</p>
+          </div>
+        </div>
+
+        <div class="split reveal">
+          <div class="split-label">The problem</div>
+          <div class="recs">
+            <div class="rec"><p class="n">01</p><h4>High turnover</h4><p>New hires take weeks to learn the club’s rules.</p></div>
+            <div class="rec"><p class="n">02</p><h4>Real-time questions</h4><p>Members ask in person and wait while staff find the answer.</p></div>
+            <div class="rec"><p class="n">03</p><h4>Inconsistent answers</h4><p>Guessing gives different answers to the same question, which hurts member trust.</p></div>
+          </div>
+        </div>
+
+        <div class="split reveal">
+          <div class="split-label">The assignment</div>
+          <div class="prose">
+            <p>Our capstone asked us to build a pilot-ready generative AI solution for a real business problem and pitch it in a five-minute product launch. We created Cox Country Club, a fictional private club named after SMU Cox, complete with 30 policy documents covering everything from guest fees to its restaurant, The Boulevard, and its bakery, Peruna’s Pastries. The tool is designed for front desk staff and members, and its buyer would be the club’s general manager.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-num">How it works</div>
+          <div>
+            <h2>One trusted source <em class="serif-italic">of club answers.</em></h2>
+            <p>Cox Concierge uses retrieval-augmented generation (RAG), so every answer comes from the club’s own documents instead of the AI’s general knowledge.</p>
+          </div>
+        </div>
+
+        <ol class="flow reveal">
+          <li><span class="flow-tag">Ask</span><h4>A question comes in</h4><p>A staff member or member types a question, even one with several parts.</p></li>
+          <li><span class="flow-tag">Retrieve</span><h4>It searches the policies</h4><p>Keyword search ranks 277 passages from the club’s 30 policy documents.</p></li>
+          <li><span class="flow-tag">Ground</span><h4>Gemini reads only those</h4><p>Google Gemini is told to answer using only the passages it was given.</p></li>
+          <li><span class="flow-tag">Respond</span><h4>It answers or drafts an email</h4><p>Staff get a friendly answer with its sources, or a reply ready to send.</p></li>
+        </ol>
+
+        <div class="split reveal" style="margin-top:72px">
+          <div class="split-label">What it does</div>
+          <div class="prose">
+            <ul>
+              <li><strong>Answers desk questions.</strong> Staff get a short, friendly answer, and a “Club info checked” link shows exactly which documents it used.</li>
+              <li><strong>Says when it doesn’t know.</strong> If the policies don’t cover a question, it says so and points staff to the manager on duty instead of guessing.</li>
+              <li><strong>Drafts replies to members.</strong> Staff paste a member’s email and get a warm, personal reply written in the club’s service style.</li>
+              <li><strong>Collects pilot feedback.</strong> Staff can rate each answer “Helpful” or “Not right,” and the ratings can be exported for review.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="split reveal">
+          <div class="split-label">Why generative AI</div>
+          <div class="prose">
+            <p>A regular FAQ page can only match one question to one answer. Cox Concierge can combine several rules into a single answer, write a personal reply to a member and admit when it doesn’t know. Competitors’ club chatbots mostly focus on bookings and sales. Ours answers from the club’s own policies, so members get the same answer at the desk and in the app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-num">Inside the app</div>
+          <div>
+            <h2>A closer look <em class="serif-italic">at the tool.</em></h2>
+          </div>
+        </div>
+
+        <figure class="figure-wide reveal">
+          <img src="cox-home.jpg" alt="Cox Concierge home screen with a question box and a list of sample front desk questions" loading="lazy">
+          <figcaption><strong>The Ask screen.</strong> Staff can type any question or start with a real desk question, like whether a member can wear jeans to dinner on Friday night.</figcaption>
+        </figure>
+
+        <div class="figure-row reveal" style="margin-top:28px">
+          <figure class="figure-wide">
+            <img src="cox-answer.jpg" alt="Cox Concierge showing the guest and pool policy passages that match a question about bringing three guests to the pool on Saturday" loading="lazy">
+            <figcaption><strong>Grounded in the policies.</strong> Asked about bringing three guests to the pool on a Saturday, it finds the rule that weekends allow only two.</figcaption>
+          </figure>
+          <figure class="figure-wide">
+            <img src="cox-draft.jpg" alt="Cox Concierge Draft a reply screen with a member’s email asking about pool guests and a birthday cake" loading="lazy">
+            <figcaption><strong>Drafting a reply.</strong> A member’s email with several questions becomes one personal response, using facts only from the club documents.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="figure-wide reveal" style="margin-top:28px">
+          <img src="cox-docs.jpg" alt="Cox Concierge knowledge base showing 30 club documents, 277 searchable passages and 20,282 words of policy" loading="lazy">
+          <figcaption><strong>The knowledge base.</strong> All 30 club documents can be browsed, so anyone can see exactly what Cox Concierge reads.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="split reveal">
+          <div class="split-label">Try it</div>
+          <div class="prose">
+            <p>Open Cox Concierge and try one of the questions from our launch demo:</p>
+            <ul>
+              <li>What’s open on Mondays?</li>
+              <li>Can I wear jeans to dinner on Friday?</li>
+              <li>Can a 14-year-old use the gym alone?</li>
+            </ul>
+            <p class="muted" style="font-size:0.95rem">The public version runs in search-only mode, which shows the matching club policies. Written AI answers turn on when a free Google Gemini key is added in the app’s AI settings. The key stays in the visitor’s own browser and is never stored in the code.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://leahdyhrkopp1.github.io/cox-concierge/" target="_blank" rel="noopener">Open Cox Concierge <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="split reveal">
+          <div class="split-label">What I learned</div>
+          <div class="prose">
+            <p>The best AI ideas come from problems you’ve actually lived. Because I answer members’ questions every week, I knew what “good” looked like at the desk: fast, friendly and the same no matter who you ask. That shaped every decision we made.</p>
+            <p>I also learned that trust is the whole product. Grounding every answer in the club’s policies, showing its sources and letting it say “I don’t know” matter more than clever wording, because one wrong answer at the front desk can cost a member’s trust. It’s the same responsible-deployment thinking I want to bring to my career.</p>
+          </div>
+        </div>
+
+        <div class="next-project">
+          <span class="eyebrow" style="margin:0">Next project</span>
+          <a class="title" href="admissions-dashboard.html">Graduate Admissions Executive Dashboard →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Leah Dyhrkopp</span>
+      <a href="index.html#contact">Get in touch</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
